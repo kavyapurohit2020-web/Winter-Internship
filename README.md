@@ -1,7 +1,5 @@
 # Winter-Internship
-# 📋 Copy-Paste Template for your GitHub `README.md` 
 
-```markdown
 # Customer Churn Prediction & Analysis System
 
 An end-to-end Machine Learning project designed to predict customer churn for subscription-based business models using supervised learning.
